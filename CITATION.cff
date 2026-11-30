@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Se você usar este software, por favor cite-o como abaixo."
+type: software
+title: "Gerador RSM: visualização de superfícies de resposta"
+abstract: "Aplicativo gratuito e de código aberto para visualizar superfícies de resposta (RSM). Desenvolvido com o auxílio do Claude (Anthropic)."
+authors:
+  - family-names: "Francisquini"
+version: "1.0.0"
+date-released: "2026-11-28"
+license: MIT

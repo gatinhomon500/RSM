@@ -1,0 +1,7 @@
+streamlit>=1.40,<2
+pandas
+numpy
+matplotlib
+openpyxl
+plotly==5.22.0
+pyinstaller
