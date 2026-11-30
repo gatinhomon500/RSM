@@ -273,7 +273,7 @@ st.markdown(
 CREDITO_CURTO = "Gerador RSM · Francisquini"
 CITACAO = (
     "Francisquini. Gerador RSM: visualização de superfícies de resposta [software]. 2026. "
-    "Desenvolvido com o auxílio do Claude (Anthropic)."
+    "Zenodo. https://doi.org/10.5281/zenodo.24685973. Desenvolvido com o auxílio do Claude (Anthropic)."
 )
 
 LOGO_SVG = (

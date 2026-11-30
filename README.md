@@ -1,5 +1,7 @@
 # Gerador RSM
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24685973.svg)](https://doi.org/10.5281/zenodo.24685973)
+
 Aplicativo gratuito e de código aberto para visualizar **superfícies de resposta** (RSM):
 digite a equação do modelo, ajuste as variáveis com controles deslizantes e veja o
 gráfico 3D, o contorno 2D ou uma superfície 3D interativa. Também permite comparar o modelo
@@ -44,7 +46,7 @@ Criado por **Francisquini** ([ORCID](https://orcid.org/0009-0009-4316-5036) · [
 Se o programa ajudou no seu trabalho, por favor cite:
 
 > Francisquini. Gerador RSM: visualização de superfícies de resposta [software]. 2026.
-> Desenvolvido com o auxílio do Claude (Anthropic).
+> Zenodo. https://doi.org/10.5281/zenodo.24685973. Desenvolvido com o auxílio do Claude (Anthropic).
 
 O GitHub também gera a citação pelo botão **Cite this repository** (arquivo `CITATION.cff`).
 
