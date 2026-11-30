@@ -40,7 +40,7 @@ Requer Python 3.11 ou 3.12.
 
 ## Créditos e como citar
 
-Criado por **Francisquini**, com o auxílio do **Claude**, IA da [Anthropic](https://www.anthropic.com).
+Criado por **Francisquini** ([ORCID](https://orcid.org/0009-0009-4316-5036) · [Currículo Lattes](https://busca-cv-lattes.cnpq.br/curriculo/8499246408465393)), com o auxílio do **Claude**, IA da [Anthropic](https://www.anthropic.com).
 Se o programa ajudou no seu trabalho, por favor cite:
 
 > Francisquini. Gerador RSM: visualização de superfícies de resposta [software]. 2026.

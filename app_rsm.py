@@ -303,6 +303,9 @@ area_rodape.markdown(
 with area_rodape.expander("Como citar este programa"):
     st.markdown("Se o Gerador RSM ajudou no seu trabalho, por favor cite:")
     st.code(CITACAO, language=None)
+    st.markdown(
+        "Autor: **Francisquini** · [ORCID](https://orcid.org/0009-0009-4316-5036) · [Currículo Lattes](https://busca-cv-lattes.cnpq.br/curriculo/8499246408465393)"
+    )
 
 # =========================================================================
 # UTILITÁRIOS PARA A FÓRMULA LIVRE (ESTILO DESMOS)
