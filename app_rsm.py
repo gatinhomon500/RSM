@@ -258,6 +258,23 @@ st.markdown(
     }
     .st-key-area_grafico iframe { height: clamp(520px, 76vh, 820px) !important; }
 
+    /* ---------- Botão Encerrar programa (vermelho) ---------- */
+    .st-key-btn_encerrar button {
+    background: #E03322 !important;
+    color: #B02323 !important;
+    border: 1px solid #7A0016 !important;
+    font-weight: 700 !important;
+    }
+    .st-key-btn_encerrar button:hover {
+    background: #E03322 !important;
+    border-color: #5C0010 !important;
+    color: #B02323 !important;
+    }
+    .st-key-btn_encerrar button:focus-visible {
+    outline: 2px solid #B00020;
+    outline-offset: 2px;
+     }
+
     /* ---------- Créditos ---------- */
     .stApp .rsm-credit {
         border-top: 1px solid var(--line); margin-top: 2rem; padding-top: .9rem;
@@ -270,9 +287,9 @@ st.markdown(
 )
 
 # Símbolo: curvas de nível (elipses) + um ponto experimental. Desenhado em SVG, sem imagens externas.
-CREDITO_CURTO = "Gerador RSM · Francisquini"
+CREDITO_CURTO = "Gerador RSM · Francisquini & Oliveira"
 CITACAO = (
-    "Francisquini. Gerador RSM: visualização de superfícies de resposta [software]. 2026. "
+    "FRANCISQUINI, Carlos E.; OLIVEIRA, Paulo R. de.. Gerador RSM: visualização de superfícies de resposta [software]. 2026. "
     "Zenodo. https://doi.org/10.5281/zenodo.24685973. Desenvolvido com o auxílio do Claude (Anthropic)."
 )
 
@@ -296,7 +313,7 @@ area_grafico = st.container(key="area_grafico")  # o gráfico fica logo abaixo d
 area_modelo = st.container()                     # equação, pontos e métricas ficam abaixo do gráfico
 area_rodape = st.container()                     # créditos
 area_rodape.markdown(
-    '<div class="rsm-credit"><b>Gerador RSM</b> · criado por <b>Francisquini</b> · '
+    '<div class="rsm-credit"><b>Gerador RSM</b> · criado por <b>Francisquini</b> & <b>Oliveira</b> · '
     "desenvolvido com o auxílio do <b>Claude</b>, IA da <b>Anthropic</b></div>",
     unsafe_allow_html=True,
 )
@@ -304,7 +321,9 @@ with area_rodape.expander("Como citar este programa"):
     st.markdown("Se o Gerador RSM ajudou no seu trabalho, por favor cite:")
     st.code(CITACAO, language=None)
     st.markdown(
-        "Autor: **Francisquini** · [ORCID](https://orcid.org/0009-0009-4316-5036) · [Currículo Lattes](https://busca-cv-lattes.cnpq.br/curriculo/8499246408465393)"
+        "Autores: \n\n"
+        "**Francisquini, Carlos Eduardo** · [ORCID](https://orcid.org/0009-0009-4316-5036) · [Currículo Lattes](https://busca-cv-lattes.cnpq.br/curriculo/8499246408465393) \n\n"
+        "**Oliveira, Paulo Roberto de** · [ORCID](https://orcid.org/0000-0001-8355-3716) · [Currículo Lattes]( https://busca-cv-lattes.cnpq.br/curriculo/9575861118583449)"
     )
 
 # =========================================================================
@@ -547,8 +566,17 @@ c_estilo = tab_graf.container()   # estilo avançado (expansíveis)
 # Só no programa instalado (o launcher define RSM_EXE): botão para fechar o programa sem terminal.
 if os.environ.get("RSM_EXE") == "1":
     st.sidebar.divider()
-    if st.sidebar.button("Encerrar programa", use_container_width=True,
-                         help="Fecha o Gerador RSM. Fechar a aba do navegador também encerra o programa."):
+    st.sidebar.warning(
+        "⚠️ **Fechar o navegador NÃO encerra o programa.** "
+        "Clique em **Encerrar Programa** antes de fechar a aba para liberar o servidor local."
+    )
+    if st.sidebar.button(
+        "Encerrar Programa",
+        use_container_width=True,
+        key="btn_encerrar",
+        help="Fecha o Gerador RSM e libera o servidor local. "
+             "Apenas fechar a aba do navegador NÃO encerra o programa.",
+    ):
         st.markdown("## Programa encerrado\n\nVocê já pode fechar esta aba do navegador.")
         threading.Timer(1.5, lambda: os._exit(0)).start()
         st.stop()
@@ -1242,7 +1270,7 @@ with c_vis:
         "Incluir crédito nas figuras",
         value=True,
         key="incluir_credito",
-        help="Adiciona uma pequena marca (Gerador RSM · Francisquini) no canto do gráfico interativo "
+        help="Adiciona uma pequena marca (Gerador RSM · Francisquini & Oliveira) no canto do gráfico interativo "
              "e das figuras baixadas em PNG.",
     )
 

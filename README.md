@@ -42,10 +42,10 @@ Requer Python 3.11 ou 3.12.
 
 ## Créditos e como citar
 
-Criado por **Francisquini** ([ORCID](https://orcid.org/0009-0009-4316-5036) · [Currículo Lattes](https://busca-cv-lattes.cnpq.br/curriculo/8499246408465393)), com o auxílio do **Claude**, IA da [Anthropic](https://www.anthropic.com).
+Criado por **Francisquini** ([ORCID](https://orcid.org/0009-0009-4316-5036) · [Currículo Lattes](https://busca-cv-lattes.cnpq.br/curriculo/8499246408465393)) & **Oliveira** ([ORCID](https://orcid.org/0000-0001-8355-3716) · [Currículo Lattes](https://busca-cv-lattes.cnpq.br/curriculo/9575861118583449)), com o auxílio do **Claude**, IA da [Anthropic](https://www.anthropic.com).
 Se o programa ajudou no seu trabalho, por favor cite:
 
-> Francisquini. Gerador RSM: visualização de superfícies de resposta [software]. 2026.
+> Francisquini & Oliveira. Gerador RSM: visualização de superfícies de resposta [software]. 2026.
 > Zenodo. https://doi.org/10.5281/zenodo.24685973. Desenvolvido com o auxílio do Claude (Anthropic).
 
 O GitHub também gera a citação pelo botão **Cite this repository** (arquivo `CITATION.cff`).

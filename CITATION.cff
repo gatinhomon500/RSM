@@ -5,8 +5,13 @@ title: "Gerador RSM: visualização de superfícies de resposta"
 abstract: "Aplicativo gratuito e de código aberto para visualizar superfícies de resposta (RSM). Desenvolvido com o auxílio do Claude (Anthropic)."
 authors:
   - family-names: "Francisquini"
+    given-names: "Carlos Eduardo"
     orcid: "https://orcid.org/0009-0009-4316-5036"
     website: "https://busca-cv-lattes.cnpq.br/curriculo/8499246408465393"
+  - family-names: "Oliveira"
+    given-names: "Paulo Roberto de"
+    orcid: "https://orcid.org/0000-0001-8355-3716"
+    website: "https://busca-cv-lattes.cnpq.br/curriculo/9575861118583449"
 version: "1.0.0"
 date-released: "2026-11-28"
 license: MIT
