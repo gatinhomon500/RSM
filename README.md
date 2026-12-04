@@ -1,7 +1,6 @@
 # RSM Generator
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24685972.svg)]
-(https://doi.org/10.5281/zenodo.24685972)
+![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24685972.svg)
 
 Free and open-source application for visualizing **Response Surface Methodology (RSM)** models.
 
