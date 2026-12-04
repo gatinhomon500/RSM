@@ -49,7 +49,7 @@ Created by **Francisquini** ([ORCID](https://orcid.org/0009-0009-4316-5036) · [
 If this software contributes to your work, please cite it as follows:
 
 > Francisquini & Oliveira. RSM Generator: Response Surface Visualization [software]. 2026.  
-> Zenodo. https://doi.org/10.5281/zenodo.24685973. Developed with assistance from Claude (Anthropic).
+> Zenodo. https://doi.org/10.5281/zenodo.24685972. Developed with assistance from Claude (Anthropic).
 
 GitHub also provides a citation through the **Cite this repository** button (`CITATION.cff` file).
 
