@@ -1,8 +1,8 @@
 cff-version: 1.2.0
-message: "Se você usar este software, por favor cite-o como abaixo."
+message: "If you use this software, please cite it as follows."
 type: software
-title: "Gerador RSM: visualização de superfícies de resposta"
-abstract: "Aplicativo gratuito e de código aberto para visualizar superfícies de resposta (RSM). Desenvolvido com o auxílio do Claude (Anthropic)."
+title: "RSM Generator: Response Surface Visualization"
+abstract: "Free and open-source application for visualizing Response Surface Methodology (RSM) models. Developed with assistance from Claude (Anthropic)."
 authors:
   - family-names: "Francisquini"
     given-names: "Carlos Eduardo"

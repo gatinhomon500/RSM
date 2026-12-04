@@ -1,56 +1,60 @@
-# Gerador RSM
+# RSM Generator
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24685973.svg)](https://doi.org/10.5281/zenodo.24685973)
 
-Aplicativo gratuito e de código aberto para visualizar **superfícies de resposta** (RSM):
-digite a equação do modelo, ajuste as variáveis com controles deslizantes e veja o
-gráfico 3D, o contorno 2D ou uma superfície 3D interativa. Também permite comparar o modelo
-com pontos experimentais (CSV ou Excel). Funciona **100% offline**, sem chaves de API nem contas.
+Free and open-source application for visualizing **Response Surface Methodology (RSM)** models.
 
-## Instalar (Windows)
+Enter the model equation, adjust the variables using sliders, and visualize the results as a 3D graph, a 2D contour plot, or an interactive 3D surface. You can also compare the model with experimental data points (CSV or Excel files).
 
-1. Acesse a página de [Releases](../../releases) e baixe o `RSM_Setup.exe`.
-2. Execute o instalador. Não precisa de Python nem de permissão de administrador.
-3. Abra o **Gerador RSM** pelo atalho. O navegador abre sozinho.
-4. Para fechar, basta fechar a aba do navegador (ou usar o botão **Encerrar programa** no menu lateral).
+Works **100% offline**, with no API keys or user accounts required.
 
-> **Aviso do Windows:** como o instalador não tem assinatura digital paga, o SmartScreen pode mostrar
-> "O Windows protegeu seu PC". Clique em **Mais informações → Executar assim mesmo**.
+## Installation (Windows)
 
-## Como usar
+1. Go to the [Releases](../../releases) page and download `RSM_Setup.exe`.
+2. Run the installer. Python and administrator privileges are not required.
+3. Launch **RSM Generator** using the desktop shortcut. Your browser will open automatically.
+4. To close the application, simply close the browser tab or click **Exit Program** in the sidebar menu.
 
-- **Aba Equação:** escreva o modelo (ex.: `a + b*X + c*Y + d*X*Y`). Cada letra além de X e Y vira um controle deslizante.
-- **Aba Dados:** carregue um `.csv` (separado por vírgula, `;` ou tab) ou `.xlsx` com os pontos medidos.
-- **Aba Gráfico:** nomes e faixas dos eixos, escala real, cores e estilo. Há opção de baixar a figura em PNG (300 dpi).
+> **Windows warning:** Since the installer does not have a paid digital signature, Windows SmartScreen may display the message "Windows protected your PC". Click **More info → Run anyway**.
 
-## Rodar a partir do código-fonte
+## How to Use
+
+- **Equation Tab:** Enter the model equation (e.g., `a + b*X + c*Y + d*X*Y`). Every variable other than X and Y automatically becomes an adjustable slider.
+- **Data Tab:** Load a `.csv` file (comma-, semicolon-, or tab-separated) or an `.xlsx` file containing your experimental data points.
+- **Plot Tab:** Customize axis labels and ranges, real-scale values, colors, and plot styles. You can also export figures as PNG files (300 dpi).
+
+## Running from Source Code
 
 ```bash
 pip install -r requirements.txt
 streamlit run app_rsm.py
 ```
 
-Requer Python 3.11 ou 3.12.
+Requires Python 3.11 or 3.12.
 
-## Gerar o instalador (para desenvolvedores)
+## Building the Installer (For Developers)
 
-1. Instale o [Python 3.12](https://www.python.org/downloads/) e o [Inno Setup 6](https://jrsoftware.org/isinfo.php).
-2. Dê dois cliques em `build_windows.bat` (gera `dist\RSM\RSM.exe`).
-   Use `build_windows.bat debug` para manter uma janela de terminal e ver mensagens de erro.
-3. Abra `instalador.iss` no Inno Setup e clique em **Compile** (gera `instalador\RSM_Setup.exe`).
-4. Se o programa não abrir, veja o log em `%LOCALAPPDATA%\GeradorRSM\rsm.log`.
+1. Install [Python 3.12](https://www.python.org/downloads/) and [Inno Setup 6](https://jrsoftware.org/isinfo.php).
+2. Double-click `build_windows.bat` (generates `dist\RSM\RSM.exe`).
 
-## Créditos e como citar
+   Use `build_windows.bat debug` to keep a terminal window open and display error messages.
 
-Criado por **Francisquini** ([ORCID](https://orcid.org/0009-0009-4316-5036) · [Currículo Lattes](https://busca-cv-lattes.cnpq.br/curriculo/8499246408465393)) & **Oliveira** ([ORCID](https://orcid.org/0000-0001-8355-3716) · [Currículo Lattes](https://busca-cv-lattes.cnpq.br/curriculo/9575861118583449)), com o auxílio do **Claude**, IA da [Anthropic](https://www.anthropic.com).
-Se o programa ajudou no seu trabalho, por favor cite:
+3. Open `installer.iss` in Inno Setup and click **Compile** (generates `installer\RSM_Setup.exe`).
+4. If the application fails to launch, check the log file at `%LOCALAPPDATA%\GeradorRSM\rsm.log`.
 
-> Francisquini & Oliveira. Gerador RSM: visualização de superfícies de resposta [software]. 2026.
-> Zenodo. https://doi.org/10.5281/zenodo.24685973. Desenvolvido com o auxílio do Claude (Anthropic).
+## Credits and Citation
 
-O GitHub também gera a citação pelo botão **Cite this repository** (arquivo `CITATION.cff`).
+Created by **Francisquini** ([ORCID](https://orcid.org/0009-0009-4316-5036) · [Lattes CV](https://busca-cv-lattes.cnpq.br/curriculo/8499246408465393)) and **Oliveira** ([ORCID](https://orcid.org/0000-0001-8355-3716) · [Lattes CV](https://busca-cv-lattes.cnpq.br/curriculo/9575861118583449)), with assistance from **Claude**, the AI assistant developed by [Anthropic](https://www.anthropic.com).
 
-## Licença
+If this software contributes to your work, please cite it as follows:
 
-Código sob [licença MIT](LICENSE). O app usa as bibliotecas livres Streamlit (Apache 2.0),
-Pandas e NumPy (BSD), Matplotlib (licença permissiva própria), openpyxl (MIT) e Plotly.js (MIT).
+> Francisquini & Oliveira. RSM Generator: Response Surface Visualization [software]. 2026.  
+> Zenodo. https://doi.org/10.5281/zenodo.24685973. Developed with assistance from Claude (Anthropic).
+
+GitHub also provides a citation through the **Cite this repository** button (`CITATION.cff` file).
+
+## License
+
+The source code is distributed under the [MIT License](LICENSE).
+
+The application uses the following open
